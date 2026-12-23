@@ -1,0 +1,9 @@
+[package]
+name = "katasa"
+version = "0.0.0"
+edition = "2024"
+description = "a futur ai"
+license = "AGPL-3.0-or-later"
+repository = "https://github.com/dualys/katasa"
+
+[dependencies]
